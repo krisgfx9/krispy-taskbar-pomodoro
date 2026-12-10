@@ -5,6 +5,9 @@
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/krisgfx9)
 [![Join our Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/ZgDDUPP8ye)
 [![Star on GitHub](https://img.shields.io/github/stars/krisgfx9/krispy-taskbar-pomodoro?style=flat&logo=github&label=Star)](https://github.com/krisgfx9/krispy-taskbar-pomodoro)
+[![Share on Reddit](https://img.shields.io/badge/Reddit-Share-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fkrisgfx9%2Fkrispy-taskbar-pomodoro&title=Pomodoro%3A%20a%20tiny%20focus%20timer%20in%20the%20Windows%20tray%20and%20on%20the%20taskbar)
+[![Report a bug](https://img.shields.io/badge/Report-a%20bug-2EA44F?logo=github&logoColor=white)](https://github.com/krisgfx9/krispy-taskbar-pomodoro/issues/new)
+[![Help translate](https://img.shields.io/badge/Help-translate-6F42C1?logo=googletranslate&logoColor=white)](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/pull/129)
 
 `Pomodoro.exe`, part of [Krispy Tools](docs/krispy-tools.md): a focus timer in the tray and on the taskbar.
 About 340 KB. It wakes only while a timer counts: once a second while the taskbar timer shows seconds, else once
